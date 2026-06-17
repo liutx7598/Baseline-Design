@@ -1,0 +1,2 @@
+warning_id,cargo_id,warning_type,severity,message,suggested_action
+W0001,,port_order_or_access,hard,1 blocking/reloading edges detected.,Reorder cargo or clear hatch access before discharge.

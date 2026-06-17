@@ -1,0 +1,18 @@
+{
+  "algorithm": "GRASP-Only",
+  "algorithm_category": "external_baseline",
+  "algorithm_class": "external_baseline",
+  "canonical_algorithm": "GRASP-Only",
+  "eval_budget": 100,
+  "fair_budget_note": "All metaheuristics count calls to the shared decoder as decoder evaluations.",
+  "fixed_decoder_evaluation_budget": 100,
+  "fixed_time_budget_seconds": null,
+  "random_seed": 11,
+  "seed": 11,
+  "support_threshold": 0.68,
+  "uses_blocking_graph": false,
+  "uses_ga": false,
+  "uses_local_repair": false,
+  "uses_safety_evaluator": false,
+  "uses_scf": false
+}

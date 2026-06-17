@@ -1,0 +1,18 @@
+budget_mode: fixed_decoder_evaluation_budget
+decoder_evaluation_budgets: [1000, 5000, 10000]
+fixed_time_budget_seconds: null
+random_seeds: "1-20"
+external_baselines:
+  - P1-C012-GA
+  - VolumeOnly-GA
+  - IndustrialRule
+  - FFD-PortAware
+  - GRASP-Only
+  - ALNS-Only
+  - ExactSmall
+shared_constraints:
+  support_ratio_threshold: 0.68
+  single_hold_only: true
+  cargo_types: [STEEL_COIL, PIPE_BUNDLE, MACHINERY_CASE]
+  discharge_ports: [P1, P2, P3]
+

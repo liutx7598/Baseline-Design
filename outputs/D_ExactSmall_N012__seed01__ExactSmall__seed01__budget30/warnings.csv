@@ -1,0 +1,2 @@
+warning_id,cargo_id,warning_type,severity,message,suggested_action
+W0001,,stack_pressure_proxy,hard,2 stack pressure proxy violations detected.,Reduce top load on fragile/limited cargo.

@@ -1,0 +1,5 @@
+cargo_id,cargo_type,discharge_port,loaded,x_m,y_m,z_m,length_m,width_m,height_m,weight_t,orientation_deg,layer,below_cargo_id,above_cargo_id,risk_flags
+C-0001,STEEL_COIL,P3,True,3.0,-4.8,0,3.0,2.5,1.2,35.0,0,0,,,
+C-0002,STEEL_COIL,P3,True,6.2,-4.8,0,3.0,2.5,1.2,35.0,0,0,,,
+C-0003,STEEL_COIL,P3,True,9.4,-4.8,0,3.0,2.5,1.2,35.0,0,0,,,
+C-0004,STEEL_COIL,P3,True,12.600000000000001,-4.8,0,3.0,2.5,1.2,35.0,0,0,,,

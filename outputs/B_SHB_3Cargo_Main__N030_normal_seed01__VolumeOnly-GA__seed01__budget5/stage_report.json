@@ -1,0 +1,62 @@
+{
+  "P1_after": {
+    "LCG_abs_error": 3.5036,
+    "TCG_abs_error": 1.5705,
+    "current_port_accessible_count": 0,
+    "local_load_violation_count": 0,
+    "reloading_operations": 0,
+    "remaining_cargo_count": 15,
+    "support_violation_count": 1,
+    "warnings": []
+  },
+  "P1_before": {
+    "LCG_abs_error": 2.0416,
+    "TCG_abs_error": 0.7114,
+    "current_port_accessible_count": 4,
+    "local_load_violation_count": 0,
+    "reloading_operations": 4,
+    "remaining_cargo_count": 20,
+    "support_violation_count": 0,
+    "warnings": []
+  },
+  "P2_after": {
+    "LCG_abs_error": 4.9621,
+    "TCG_abs_error": 1.1461,
+    "current_port_accessible_count": 0,
+    "local_load_violation_count": 0,
+    "reloading_operations": 0,
+    "remaining_cargo_count": 8,
+    "support_violation_count": 1,
+    "warnings": []
+  },
+  "P2_before": {
+    "LCG_abs_error": 3.5036,
+    "TCG_abs_error": 1.5705,
+    "current_port_accessible_count": 7,
+    "local_load_violation_count": 0,
+    "reloading_operations": 0,
+    "remaining_cargo_count": 15,
+    "support_violation_count": 1,
+    "warnings": []
+  },
+  "P3_before": {
+    "LCG_abs_error": 4.9621,
+    "TCG_abs_error": 1.1461,
+    "current_port_accessible_count": 8,
+    "local_load_violation_count": 0,
+    "reloading_operations": 0,
+    "remaining_cargo_count": 8,
+    "support_violation_count": 1,
+    "warnings": []
+  },
+  "initial_loaded": {
+    "LCG_abs_error": 2.0416,
+    "TCG_abs_error": 0.7114,
+    "current_port_accessible_count": 0,
+    "local_load_violation_count": 0,
+    "reloading_operations": 0,
+    "remaining_cargo_count": 20,
+    "support_violation_count": 0,
+    "warnings": []
+  }
+}

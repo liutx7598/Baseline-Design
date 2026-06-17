@@ -1,0 +1,22 @@
+{
+  "average_blocking_depth": 0.0,
+  "depths": {},
+  "edge_count": 0,
+  "edges": [],
+  "max_blocking_depth": 0,
+  "nodes": [
+    "C-0002",
+    "C-0006",
+    "C-0008",
+    "C-0003",
+    "C-0004",
+    "C-0007",
+    "C-0001",
+    "C-0005"
+  ],
+  "reloading_operations_per_port": {
+    "P1": 0,
+    "P2": 0,
+    "P3": 0
+  }
+}

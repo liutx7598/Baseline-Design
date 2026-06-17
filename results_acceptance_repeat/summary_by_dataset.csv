@@ -1,0 +1,12 @@
+dataset_id,metric,mean,std,median,best,worst,runtime_mean,runtime_std,count,n
+B_SHB_3Cargo_Main/N030_normal_balanced_balanced_ports_seed01,volume_utilization,0.1031,0.0,0.1031,0.1031,0.1031,1.710167,1.176733,12,12
+B_SHB_3Cargo_Main/N030_normal_balanced_balanced_ports_seed01,loaded_ratio,1.0,0.0,1.0,1.0,1.0,1.710167,1.176733,12,12
+B_SHB_3Cargo_Main/N030_normal_balanced_balanced_ports_seed01,total_reloading_operations,6.583333,5.838093,5.5,0.0,14.0,1.710167,1.176733,12,12
+B_SHB_3Cargo_Main/N030_normal_balanced_balanced_ports_seed01,blocking_graph_edges,6.583333,5.838093,5.5,0.0,14.0,1.710167,1.176733,12,12
+B_SHB_3Cargo_Main/N030_normal_balanced_balanced_ports_seed01,hard_violation_count,8.083333,5.247655,6.5,15.0,2.0,1.710167,1.176733,12,12
+B_SHB_3Cargo_Main/N030_normal_balanced_balanced_ports_seed01,support_ratio,0.99205,0.012019,1.0,1.0,0.9719,1.710167,1.176733,12,12
+B_SHB_3Cargo_Main/N030_normal_balanced_balanced_ports_seed01,local_load_violation_count,0.0,0.0,0.0,0.0,0.0,1.710167,1.176733,12,12
+B_SHB_3Cargo_Main/N030_normal_balanced_balanced_ports_seed01,TCG_abs_error,1.751858,1.282255,2.2456,0.0171,3.1048,1.710167,1.176733,12,12
+B_SHB_3Cargo_Main/N030_normal_balanced_balanced_ports_seed01,LCG_abs_error,5.990433,4.778034,4.41435,0.6244,12.1834,1.710167,1.176733,12,12
+B_SHB_3Cargo_Main/N030_normal_balanced_balanced_ports_seed01,decoder_evaluations,13.666667,9.354953,20.0,20.0,1.0,1.710167,1.176733,12,12
+B_SHB_3Cargo_Main/N030_normal_balanced_balanced_ports_seed01,runtime_seconds,1.710167,1.176733,2.448893,0.115635,2.656704,1.710167,1.176733,12,12

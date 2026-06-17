@@ -1,0 +1,3 @@
+warning_id,cargo_id,warning_type,severity,message,suggested_action
+W0001,,port_order_or_access,hard,30 blocking/reloading edges detected.,Reorder cargo or clear hatch access before discharge.
+W0002,,tcg_proxy,hard,TCG abs error 2.471 exceeds proxy threshold.,Rebalance port/starboard distribution.

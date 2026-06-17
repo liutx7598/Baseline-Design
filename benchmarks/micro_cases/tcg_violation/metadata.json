@@ -1,0 +1,29 @@
+{
+  "benchmark_family": "micro_cases",
+  "cargo_count": 4,
+  "cargo_mix": {
+    "MACHINERY_CASE": 0.0,
+    "PIPE_BUNDLE": 0.0,
+    "STEEL_COIL": 1.0
+  },
+  "created_at": "2026-06-17T00:00:00Z",
+  "dataset_id": "tcg_violation",
+  "generator_version": "shb-benchmark-generator-0.1.0",
+  "is_development": false,
+  "is_for_final_test": false,
+  "is_for_tuning": false,
+  "is_for_validation": false,
+  "is_stress": false,
+  "is_test": false,
+  "is_validation": false,
+  "notes": "Hand-built unit case for constraint evaluator tests; not used for performance comparison.",
+  "port_mix": {
+    "P1": 0.0,
+    "P2": 0.0,
+    "P3": 1.0
+  },
+  "random_seed": 0,
+  "scenario_type": "tcg_violation",
+  "volume_pressure": 0.03,
+  "weight_pressure": 1.1667
+}

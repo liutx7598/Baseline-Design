@@ -1,0 +1,8 @@
+{
+  "best_known_objective": 681.40525,
+  "feasibility_status": "best_known",
+  "optimal_objective": null,
+  "optimality_gap": 0.0,
+  "proposed_objective": 681.40525,
+  "runtime": 0.478755
+}

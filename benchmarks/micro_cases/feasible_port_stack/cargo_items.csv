@@ -1,0 +1,4 @@
+cargo_id,cargo_type,discharge_port,length_m,width_m,height_m,weight_t,volume_m3,stackable,max_stack_layers,max_top_load_t,fragile,heavy,allowed_orientations,preferred_orientation,priority,lashing_required
+C-0001,PIPE_BUNDLE,P3,4.0,3.0,1.0,5.0,12.0,True,3,20.0,False,False,0,along_x,3,True
+C-0002,PIPE_BUNDLE,P2,4.0,3.0,1.0,5.0,12.0,True,3,20.0,False,False,0,along_x,2,True
+C-0003,MACHINERY_CASE,P1,4.0,3.0,1.0,2.0,12.0,True,2,3.0,True,False,0|90,any,1,False

@@ -1,0 +1,15 @@
+{
+  "hatch_x_max": 34.0,
+  "hatch_x_min": 26.0,
+  "hatch_y_max": 3.0,
+  "hatch_y_min": -3.0,
+  "hold_height_m": 8.0,
+  "hold_id": "HOLD_01",
+  "hold_length_m": 60.0,
+  "hold_width_m": 12.0,
+  "max_lcg_error_m": 5.0,
+  "max_load_t": 2000.0,
+  "max_tcg_error_m": 0.8,
+  "target_lcg_m": 30.0,
+  "target_tcg_m": 0.0
+}

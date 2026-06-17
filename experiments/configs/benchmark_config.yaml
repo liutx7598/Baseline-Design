@@ -1,0 +1,28 @@
+theme:
+  hold_scope: single_hold
+  cargo_types: [STEEL_COIL, PIPE_BUNDLE, MACHINERY_CASE]
+  discharge_sequence: [P1, P2, P3]
+splits: [development, validation, test, stress, exact_small, micro_cases]
+families:
+  literature_mapped:
+    - A_P1C012_3P_Time
+    - A_P1C012_3P_Balanced
+  main:
+    name: B_SHB_3Cargo_Main
+    sizes: [N030, N060, N100, N150, N200]
+    seeds: 20
+    volume_pressures: [loose, normal, tight]
+    cargo_mixes: [balanced, heavy_dominant, long_dominant, fragile_dominant]
+    port_mixes: [balanced_ports, early_heavy, late_heavy]
+  stress:
+    names:
+      - C_Stress_PortConflict
+      - C_Stress_HeavyCenter
+      - C_Stress_LongCargo
+      - C_Stress_FragileMix
+      - C_Stress_HatchAccess
+    sizes: [N060, N100]
+    seeds: 20
+  exact_small:
+    sizes: [N008, N012, N015, N020]
+

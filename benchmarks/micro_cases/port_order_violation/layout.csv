@@ -1,0 +1,3 @@
+cargo_id,cargo_type,discharge_port,loaded,x_m,y_m,z_m,length_m,width_m,height_m,weight_t,orientation_deg,layer,below_cargo_id,above_cargo_id,risk_flags
+C-0001,PIPE_BUNDLE,P1,True,2,-1.5,0,4.0,3.0,1.0,5.0,0,0,,C-0002,
+C-0002,PIPE_BUNDLE,P3,True,2,-1.5,1,4.0,3.0,1.0,5.0,0,1,C-0001,,

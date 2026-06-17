@@ -1,0 +1,9 @@
+cargo_id,cargo_type,discharge_port,loaded,x_m,y_m,z_m,length_m,width_m,height_m,weight_t,orientation_deg,layer,below_cargo_id,above_cargo_id,risk_flags
+C-0002,MACHINERY_CASE,P3,True,0.0,-4.0,0.0,3.84,7.943,3.296,10.616,90,0,,C-0005,
+C-0006,STEEL_COIL,P2,True,3.84,-4.0,0.0,6.284,3.84,4.2,39.81,0,0,,,tcg_proxy
+C-0008,PIPE_BUNDLE,P3,True,3.84,-0.16,0.0,7.125,3.84,4.2,20.561,0,0,,,tcg_proxy
+C-0003,STEEL_COIL,P2,True,10.124,-4.0,0.0,5.678,3.84,4.2,36.112,0,0,,,tcg_proxy
+C-0004,MACHINERY_CASE,P1,True,15.802,-4.0,0.0,7.882,3.84,3.794,15.736,0,0,,,tcg_proxy
+C-0007,PIPE_BUNDLE,P2,True,10.965,-0.16,0.0,5.76,3.84,3.786,17.067,0,0,,,tcg_proxy
+C-0001,PIPE_BUNDLE,P1,True,16.725,-0.16,0.0,6.807,3.84,4.2,19.264,0,0,,,tcg_proxy
+C-0005,MACHINERY_CASE,P1,True,0.0,-4.0,3.296,3.84,5.903,2.686,7.323,90,1,C-0002,,tcg_proxy

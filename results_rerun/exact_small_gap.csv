@@ -1,0 +1,2 @@
+run_id,dataset_id,algorithm,seed,feasibility_status,best_known_objective,proposed_objective,optimality_gap,runtime_seconds
+D_ExactSmall_N008__seed01__ExactSmall__seed01__budget100,D_ExactSmall_N008/seed01,ExactSmall,1,best_known,667.97985,649.6677,0.027414,0.488869

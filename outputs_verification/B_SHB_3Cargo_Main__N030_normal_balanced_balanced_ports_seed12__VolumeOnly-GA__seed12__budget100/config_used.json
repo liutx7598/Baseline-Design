@@ -1,0 +1,9 @@
+{
+  "algorithm": "VolumeOnly-GA",
+  "algorithm_class": "external_baseline",
+  "fair_budget_note": "All metaheuristics count calls to the shared decoder as decoder evaluations.",
+  "fixed_decoder_evaluation_budget": 100,
+  "fixed_time_budget_seconds": null,
+  "random_seed": 12,
+  "support_threshold": 0.68
+}

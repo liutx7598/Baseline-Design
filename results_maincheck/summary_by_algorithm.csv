@@ -1,0 +1,12 @@
+algorithm,metric,mean,std,median,best,worst,runtime_mean,runtime_std,count,n
+FullProposed,volume_utilization,0.067225,0.006449,0.06675,0.083,0.0593,2.813008,0.385634,20,20
+FullProposed,loaded_ratio,1.0,0.0,1.0,1.0,1.0,2.813008,0.385634,20,20
+FullProposed,total_reloading_operations,0.0,0.0,0.0,0.0,0.0,2.813008,0.385634,20,20
+FullProposed,blocking_graph_edges,0.0,0.0,0.0,0.0,0.0,2.813008,0.385634,20,20
+FullProposed,hard_violation_count,0.0,0.0,0.0,0.0,0.0,2.813008,0.385634,20,20
+FullProposed,support_ratio,1.0,0.0,1.0,1.0,1.0,2.813008,0.385634,20,20
+FullProposed,local_load_violation_count,0.0,0.0,0.0,0.0,0.0,2.813008,0.385634,20,20
+FullProposed,TCG_abs_error,0.17139,0.186947,0.07655,0.0011,0.6445,2.813008,0.385634,20,20
+FullProposed,LCG_abs_error,0.057705,0.061131,0.0365,0.0,0.1896,2.813008,0.385634,20,20
+FullProposed,decoder_evaluations,100.0,0.0,100.0,100.0,100.0,2.813008,0.385634,20,20
+FullProposed,runtime_seconds,2.813008,0.385634,2.897677,1.581393,3.158458,2.813008,0.385634,20,20

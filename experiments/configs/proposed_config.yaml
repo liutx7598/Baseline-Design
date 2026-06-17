@@ -1,0 +1,18 @@
+budget_mode: fixed_decoder_evaluation_budget
+decoder_evaluation_budgets: [1000, 5000, 10000]
+ablation_variants:
+  - GA-OriginalDecoder
+  - GA-SCF
+  - GA-SCF-Blocking
+  - GA-SCF-Blocking-Safety
+  - FullProposed
+modules:
+  scf_decoder: proposed/scf_decoder.py
+  blocking_graph: proposed/blocking_graph.py
+  safety_evaluator: proposed/safety_evaluator.py
+  local_repair: proposed/local_repair.py
+  hybrid_optimizer: proposed/hybrid_optimizer.py
+notes:
+  - Ablation variants are not external baselines.
+  - FullProposed uses the same decoder-evaluation budget as all metaheuristic baselines.
+

@@ -1,0 +1,9 @@
+{
+  "algorithm": "FullProposed",
+  "algorithm_class": "ablation_variant",
+  "fair_budget_note": "All metaheuristics count calls to the shared decoder as decoder evaluations.",
+  "fixed_decoder_evaluation_budget": 30,
+  "fixed_time_budget_seconds": null,
+  "random_seed": 7,
+  "support_threshold": 0.68
+}

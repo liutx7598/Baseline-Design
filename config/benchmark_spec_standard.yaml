@@ -1,0 +1,20 @@
+spec_name: benchmark_spec_standard
+description: SCI acceptance standard for the main single-hold breakbulk benchmark.
+fixed_manifest: false
+expected_infeasible: false
+cargo_parameter_ranges:
+  STEEL_COIL:
+    length_m: [1.2, 2.4]
+    width_m: [1.2, 2.4]
+    height_m: [1.2, 2.4]
+    weight_t: [8.0, 30.0]
+  PIPE_BUNDLE:
+    length_m: [6.0, 14.0]
+    width_m: [0.8, 2.2]
+    height_m: [0.5, 1.6]
+    weight_t: [2.0, 16.0]
+  MACHINERY_CASE:
+    length_m: [1.5, 6.0]
+    width_m: [1.0, 3.0]
+    height_m: [1.0, 3.2]
+    weight_t: [1.0, 18.0]

@@ -1,0 +1,19 @@
+{
+  "algorithm": "FullProposed",
+  "algorithm_category": "proposed",
+  "algorithm_class": "proposed",
+  "budget_type": "decoder_evaluation",
+  "canonical_algorithm": "FullProposed",
+  "eval_budget": 100,
+  "fair_budget_note": "All metaheuristics count calls to the shared decoder as decoder evaluations.",
+  "fixed_decoder_evaluation_budget": 100,
+  "fixed_time_budget_seconds": null,
+  "random_seed": 10,
+  "seed": 10,
+  "support_threshold": 0.68,
+  "uses_blocking_graph": true,
+  "uses_ga": true,
+  "uses_local_repair": true,
+  "uses_safety_evaluator": true,
+  "uses_scf": true
+}

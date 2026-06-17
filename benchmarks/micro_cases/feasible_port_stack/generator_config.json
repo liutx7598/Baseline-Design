@@ -1,0 +1,14 @@
+{
+  "cargo_types": [
+    "STEEL_COIL",
+    "PIPE_BUNDLE",
+    "MACHINERY_CASE"
+  ],
+  "micro_case": "feasible_port_stack",
+  "ports": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "single_hold_only": true
+}

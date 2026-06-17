@@ -1,0 +1,14 @@
+{
+  "cargo_types": [
+    "STEEL_COIL",
+    "PIPE_BUNDLE",
+    "MACHINERY_CASE"
+  ],
+  "micro_case": "hatch_access_violation",
+  "ports": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "single_hold_only": true
+}

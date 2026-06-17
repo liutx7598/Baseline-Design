@@ -1,0 +1,2 @@
+warning_id,cargo_id,warning_type,severity,message,suggested_action
+W0001,,tcg_proxy,hard,TCG abs error 4.128 exceeds proxy threshold.,Rebalance port/starboard distribution.

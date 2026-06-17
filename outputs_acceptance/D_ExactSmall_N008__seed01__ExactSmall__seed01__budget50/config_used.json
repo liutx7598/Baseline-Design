@@ -1,0 +1,18 @@
+{
+  "algorithm": "ExactSmall",
+  "algorithm_category": "exact_small",
+  "algorithm_class": "exact_small",
+  "canonical_algorithm": "ExactSmall",
+  "eval_budget": 50,
+  "fair_budget_note": "All metaheuristics count calls to the shared decoder as decoder evaluations.",
+  "fixed_decoder_evaluation_budget": 50,
+  "fixed_time_budget_seconds": null,
+  "random_seed": 1,
+  "seed": 1,
+  "support_threshold": 0.68,
+  "uses_blocking_graph": false,
+  "uses_ga": false,
+  "uses_local_repair": false,
+  "uses_safety_evaluator": false,
+  "uses_scf": false
+}

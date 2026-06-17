@@ -1,0 +1,2 @@
+algorithm,algorithm_category,count,mean_loaded_ratio,mean_volume_utilization,mean_total_reloading_operations,mean_hard_violation_count,mean_objective_value,mean_runtime_seconds
+FullProposed,proposed,6,0.980567,0.085717,0.0,0.0,493.149433,2.415945

@@ -1,0 +1,93 @@
+{
+  "benchmark_spec_name": "benchmark_spec_standard",
+  "benchmark_spec_path": "config\\benchmark_spec_standard.yaml",
+  "cargo_mix": {
+    "MACHINERY_CASE": 0.25,
+    "PIPE_BUNDLE": 0.55,
+    "STEEL_COIL": 0.2
+  },
+  "cargo_mix_name": "long_dominant",
+  "cargo_parameter_ranges": {
+    "MACHINERY_CASE": {
+      "height_m": [
+        1.0,
+        3.2
+      ],
+      "length_m": [
+        1.5,
+        6.0
+      ],
+      "weight_t": [
+        1.0,
+        18.0
+      ],
+      "width_m": [
+        1.0,
+        3.0
+      ]
+    },
+    "PIPE_BUNDLE": {
+      "height_m": [
+        0.5,
+        1.6
+      ],
+      "length_m": [
+        6.0,
+        14.0
+      ],
+      "weight_t": [
+        2.0,
+        16.0
+      ],
+      "width_m": [
+        0.8,
+        2.2
+      ]
+    },
+    "STEEL_COIL": {
+      "height_m": [
+        1.2,
+        2.4
+      ],
+      "length_m": [
+        1.2,
+        2.4
+      ],
+      "weight_t": [
+        8.0,
+        30.0
+      ],
+      "width_m": [
+        1.2,
+        2.4
+      ]
+    }
+  },
+  "cargo_types": [
+    "STEEL_COIL",
+    "PIPE_BUNDLE",
+    "MACHINERY_CASE"
+  ],
+  "fixed_manifest": false,
+  "n": 100,
+  "port_mix": {
+    "P1": 0.25,
+    "P2": 0.3,
+    "P3": 0.45
+  },
+  "port_mix_name": "late_heavy",
+  "ports": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "pressure": "tight",
+  "pressure_range": [
+    1.05,
+    1.25
+  ],
+  "random_seed": 10,
+  "single_hold_only": true,
+  "stress": null,
+  "volume_pressure_basis": "volume_m3 stowage proxy; physical envelopes remain within cargo_parameter_ranges"
+}

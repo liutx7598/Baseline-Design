@@ -1,0 +1,29 @@
+{
+  "benchmark_family": "B_SHB_3Cargo_Main",
+  "cargo_count": 30,
+  "cargo_mix": {
+    "MACHINERY_CASE": 0.3333,
+    "PIPE_BUNDLE": 0.3667,
+    "STEEL_COIL": 0.3
+  },
+  "created_at": "2026-06-17T00:00:00Z",
+  "dataset_id": "B_SHB_3Cargo_Main/N030_loose_balanced_balanced_ports_seed11",
+  "generator_version": "shb-benchmark-generator-0.1.0",
+  "is_development": false,
+  "is_for_final_test": true,
+  "is_for_tuning": false,
+  "is_for_validation": false,
+  "is_stress": false,
+  "is_test": true,
+  "is_validation": false,
+  "notes": "",
+  "port_mix": {
+    "P1": 0.3333,
+    "P2": 0.3333,
+    "P3": 0.3333
+  },
+  "random_seed": 11,
+  "scenario_type": "main",
+  "volume_pressure": 0.675,
+  "weight_pressure": 0.0592
+}

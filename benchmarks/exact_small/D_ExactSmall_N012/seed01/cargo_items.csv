@@ -1,0 +1,13 @@
+cargo_id,cargo_type,discharge_port,length_m,width_m,height_m,weight_t,volume_m3,stackable,max_stack_layers,max_top_load_t,fragile,heavy,allowed_orientations,preferred_orientation,priority,lashing_required
+C-0001,PIPE_BUNDLE,P3,12.907,1.95,1.055,4.907,81.909,True,3,20.0,False,False,0,along_x,3,True
+C-0002,MACHINERY_CASE,P3,1.748,1.511,2.725,1.0,46.023,True,2,3.0,True,False,0|90,any,3,False
+C-0003,STEEL_COIL,P2,1.44,1.854,2.023,8.0,54.902,False,1,0.0,False,True,0|90,any,2,True
+C-0004,MACHINERY_CASE,P1,3.211,1.884,2.118,1.666,49.305,True,2,3.0,True,False,0|90,any,1,False
+C-0005,PIPE_BUNDLE,P1,10.159,1.361,1.04,2.223,45.365,True,3,20.0,False,False,0,along_x,1,True
+C-0006,PIPE_BUNDLE,P1,6.531,1.764,1.533,3.268,83.957,True,3,20.0,False,False,0,along_x,1,True
+C-0007,STEEL_COIL,P2,1.683,1.437,1.802,8.0,63.35,False,1,0.0,False,True,0|90,any,2,True
+C-0008,MACHINERY_CASE,P3,4.913,2.075,2.857,3.214,44.337,True,2,3.0,True,False,0|90,any,3,False
+C-0009,PIPE_BUNDLE,P3,10.105,2.088,1.128,4.231,84.191,True,3,20.0,False,False,0,along_x,3,True
+C-0010,STEEL_COIL,P2,1.546,1.853,2.303,8.0,83.721,False,1,0.0,False,True,0|90,any,2,True
+C-0011,MACHINERY_CASE,P1,4.97,2.609,2.911,4.856,94.213,True,2,3.0,True,False,0|90,any,1,False
+C-0012,STEEL_COIL,P2,2.14,1.821,1.867,8.0,46.326,False,1,0.0,False,True,0|90,any,2,True

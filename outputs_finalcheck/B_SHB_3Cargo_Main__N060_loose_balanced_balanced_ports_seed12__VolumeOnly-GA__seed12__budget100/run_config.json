@@ -1,0 +1,19 @@
+{
+  "algorithm": "VolumeOnly-GA",
+  "algorithm_category": "external_baseline",
+  "algorithm_class": "external_baseline",
+  "budget_type": "decoder_evaluation",
+  "canonical_algorithm": "VolumeOnly-GA",
+  "eval_budget": 100,
+  "fair_budget_note": "All metaheuristics count calls to the shared decoder as decoder evaluations.",
+  "fixed_decoder_evaluation_budget": 100,
+  "fixed_time_budget_seconds": null,
+  "random_seed": 12,
+  "seed": 12,
+  "support_threshold": 0.68,
+  "uses_blocking_graph": false,
+  "uses_ga": true,
+  "uses_local_repair": false,
+  "uses_safety_evaluator": false,
+  "uses_scf": false
+}

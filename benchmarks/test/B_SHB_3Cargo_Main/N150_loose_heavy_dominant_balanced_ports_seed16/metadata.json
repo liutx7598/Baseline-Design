@@ -1,0 +1,89 @@
+{
+  "benchmark_family": "B_SHB_3Cargo_Main",
+  "benchmark_spec_name": "benchmark_spec_standard",
+  "benchmark_spec_path": "config\\benchmark_spec_standard.yaml",
+  "cargo_count": 150,
+  "cargo_mix": {
+    "MACHINERY_CASE": 0.3,
+    "PIPE_BUNDLE": 0.2467,
+    "STEEL_COIL": 0.4533
+  },
+  "cargo_parameter_ranges": {
+    "MACHINERY_CASE": {
+      "height_m": [
+        1.0,
+        3.2
+      ],
+      "length_m": [
+        1.5,
+        6.0
+      ],
+      "weight_t": [
+        1.0,
+        18.0
+      ],
+      "width_m": [
+        1.0,
+        3.0
+      ]
+    },
+    "PIPE_BUNDLE": {
+      "height_m": [
+        0.5,
+        1.6
+      ],
+      "length_m": [
+        6.0,
+        14.0
+      ],
+      "weight_t": [
+        2.0,
+        16.0
+      ],
+      "width_m": [
+        0.8,
+        2.2
+      ]
+    },
+    "STEEL_COIL": {
+      "height_m": [
+        1.2,
+        2.4
+      ],
+      "length_m": [
+        1.2,
+        2.4
+      ],
+      "weight_t": [
+        8.0,
+        30.0
+      ],
+      "width_m": [
+        1.2,
+        2.4
+      ]
+    }
+  },
+  "created_at": "2026-06-17T00:00:00Z",
+  "dataset_id": "B_SHB_3Cargo_Main/N150_loose_heavy_dominant_balanced_ports_seed16",
+  "expected_infeasible": false,
+  "fixed_manifest": false,
+  "generator_version": "shb-benchmark-generator-0.1.0",
+  "is_development": false,
+  "is_for_final_test": true,
+  "is_for_tuning": false,
+  "is_for_validation": false,
+  "is_stress": false,
+  "is_test": true,
+  "is_validation": false,
+  "notes": "",
+  "port_mix": {
+    "P1": 0.3333,
+    "P2": 0.34,
+    "P3": 0.3267
+  },
+  "random_seed": 16,
+  "scenario_type": "main",
+  "volume_pressure": 0.675,
+  "weight_pressure": 0.367
+}

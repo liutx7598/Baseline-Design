@@ -1,0 +1,89 @@
+{
+  "average_blocking_depth": 1.0,
+  "depths": {
+    "C-0003": 1,
+    "C-0014": 1,
+    "C-0022": 1,
+    "C-0030": 1
+  },
+  "edge_count": 8,
+  "edges": [
+    {
+      "from": "C-0021",
+      "port": "P2",
+      "reason": "vertical_stack",
+      "to": "C-0022"
+    },
+    {
+      "from": "C-0016",
+      "port": "P1",
+      "reason": "hatch_access",
+      "to": "C-0014"
+    },
+    {
+      "from": "C-0012",
+      "port": "P1",
+      "reason": "hatch_access",
+      "to": "C-0014"
+    },
+    {
+      "from": "C-0013",
+      "port": "P1",
+      "reason": "vertical_stack",
+      "to": "C-0003"
+    },
+    {
+      "from": "C-0028",
+      "port": "P1",
+      "reason": "hatch_access",
+      "to": "C-0030"
+    },
+    {
+      "from": "C-0008",
+      "port": "P1",
+      "reason": "hatch_access",
+      "to": "C-0030"
+    },
+    {
+      "from": "C-0017",
+      "port": "P1",
+      "reason": "hatch_access",
+      "to": "C-0030"
+    },
+    {
+      "from": "C-0029",
+      "port": "P1",
+      "reason": "hatch_access",
+      "to": "C-0030"
+    }
+  ],
+  "max_blocking_depth": 1,
+  "nodes": [
+    "C-0022",
+    "C-0018",
+    "C-0014",
+    "C-0016",
+    "C-0011",
+    "C-0012",
+    "C-0028",
+    "C-0008",
+    "C-0017",
+    "C-0003",
+    "C-0027",
+    "C-0010",
+    "C-0030",
+    "C-0029",
+    "C-0005",
+    "C-0002",
+    "C-0004",
+    "C-0019",
+    "C-0021",
+    "C-0013",
+    "C-0001"
+  ],
+  "reloading_operations_per_port": {
+    "P1": 7,
+    "P2": 1,
+    "P3": 0
+  }
+}

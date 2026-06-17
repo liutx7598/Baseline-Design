@@ -1,0 +1,11 @@
+{
+  "algorithm_objective": 139.1147,
+  "aux_decoder_evaluations": 200,
+  "best_known_objective": 139.9657,
+  "budget_type": "exact_solver_time",
+  "feasibility_status": "best_known",
+  "optimal_objective": null,
+  "optimality_gap": 0.00608,
+  "proposed_objective": 139.1147,
+  "runtime": 0.805004
+}

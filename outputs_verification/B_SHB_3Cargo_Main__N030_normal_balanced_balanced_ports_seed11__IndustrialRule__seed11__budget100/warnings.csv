@@ -1,0 +1,3 @@
+warning_id,cargo_id,warning_type,severity,message,suggested_action
+W0001,,stack_pressure_proxy,hard,6 stack pressure proxy violations detected.,Reduce top load on fragile/limited cargo.
+W0002,,lcg_proxy,proxy,LCG abs error 6.219 exceeds proxy threshold.,Move cargo closer to target LCG.

@@ -1,0 +1,43 @@
+{
+  "MACHINERY_CASE": {
+    "can_be_loaded_above": true,
+    "can_load_on_top_of": [
+      "FLOOR",
+      "MACHINERY_CASE"
+    ],
+    "fragile": true,
+    "heavy": false,
+    "max_stack_layers": 2,
+    "max_top_load_t": 3.0,
+    "preferred_layer": "any",
+    "preferred_orientation": "any",
+    "stackable": true
+  },
+  "PIPE_BUNDLE": {
+    "can_be_loaded_above": true,
+    "can_load_on_top_of": [
+      "FLOOR",
+      "PIPE_BUNDLE"
+    ],
+    "fragile": false,
+    "heavy": false,
+    "max_stack_layers": 3,
+    "max_top_load_t": 20.0,
+    "preferred_layer": "any",
+    "preferred_orientation": "along_x",
+    "stackable": true
+  },
+  "STEEL_COIL": {
+    "can_be_loaded_above": false,
+    "can_load_on_top_of": [
+      "FLOOR"
+    ],
+    "fragile": false,
+    "heavy": true,
+    "max_stack_layers": 1,
+    "max_top_load_t": 0.0,
+    "preferred_layer": "bottom",
+    "preferred_orientation": "any",
+    "stackable": false
+  }
+}

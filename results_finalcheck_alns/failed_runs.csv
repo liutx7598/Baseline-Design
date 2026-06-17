@@ -1,0 +1,2 @@
+run_id,dataset_id,algorithm,seed,status,hard_violation_count,error_message
+B_SHB_3Cargo_Main__N030_normal_balanced_balanced_ports_seed01__ALNS-Only__seed11__budget100,B_SHB_3Cargo_Main/N030_normal_balanced_balanced_ports_seed01,ALNS-Only,11,hard_infeasible,5,

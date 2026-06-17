@@ -1,0 +1,17 @@
+{
+  "loaded_count": 54,
+  "total_count": 100,
+  "loaded_volume": 2778000000,
+  "hold_volume": 2912000000,
+  "volume_utilization": 0.9539835164835165,
+  "loaded_weight": 1746000.0,
+  "max_load": 1747200,
+  "weight_utilization": 0.9993131868131868,
+  "total_reloading": 9,
+  "fitness": 72.39871794871796,
+  "alpha": 2.670940170940171e-08,
+  "beta": 0.2,
+  "seed": 7,
+  "generation": 0,
+  "mode": "ComplexityAware-GA"
+}

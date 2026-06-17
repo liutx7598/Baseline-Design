@@ -1,0 +1,2 @@
+loaded_count,total_count,loaded_volume,hold_volume,volume_utilization,loaded_weight,max_load,weight_utilization,total_reloading,fitness,alpha,beta,seed,generation,mode
+59,100,2789625000,2912000000,0.9579756181318682,1745775.0,1747200,0.9991844093406593,4,73.70921474358975,2.670940170940171e-08,0.2,42,123,ComplexityAware-GA

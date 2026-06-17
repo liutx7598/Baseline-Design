@@ -1,0 +1,2 @@
+warning_id,cargo_id,warning_type,severity,message,suggested_action
+W0001,,lcg_proxy,hard,LCG abs error 11.847 exceeds proxy threshold.,Move cargo closer to target LCG.
